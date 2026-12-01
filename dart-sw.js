@@ -1,5 +1,5 @@
 /* Offline cache for Dart Sprachzähler. The scoring and speech logic is untouched. */
-const CACHE = 'dart-pwa-v5-offline-2';
+const CACHE = 'dart-pwa-v6-spielabend-1';
 const FILES = ['./dart_app.html','./dart-app.webmanifest','./dart-icon-192.png','./dart-icon-512.png'];
 const APP = new URL('./dart_app.html', self.registration.scope).href;
 self.addEventListener('install', event => {
